@@ -315,3 +315,7 @@ a.card:hover { text-decoration: none; transform: scale(1.015); box-shadow: 0 8px
 .cards.midia { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
 .midia .card { display: flex; flex-direction: column; }
 .midia .card .mais { margin-top: auto; }
+
+/* Listas dentro de texto longo */
+.texto ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+.texto li { margin-bottom: 0.35rem; }
