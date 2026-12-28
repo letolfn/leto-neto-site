@@ -5,84 +5,106 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Leto Neto</title>
   <meta name="description" content="Leto Neto: criador de conteúdo, desenvolvedor de apps Android e empreendedor. Do Piauí para a Califórnia.">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#ff7f9b">
   <link rel="icon" href="img/leto-quadrada.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700;800;900&amp;display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <a class="logo" href="index.html">Leto Neto</a>
-      <nav class="menu" aria-label="Menu principal">
-        <ul>
-          <li><a href="index.html" aria-current="page">Início</a></li>
-          <li><a href="sobre.html">Sobre mim</a></li>
-          <li><a href="desenvolvedor.html">Desenvolvedor</a></li>
-          <li><a href="empreendedor.html">Empreendedor</a></li>
-          <li><a href="contato.html">Contato</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <div class="topo">
+    <img class="topo-dunas" src="img/dunas.jpg" alt="" width="1500" height="1650">
 
-  <main>
+    <header class="site-header">
+      <div class="menu-capsula">
+        <a class="logo" href="index.html">Leto Neto</a>
+        <nav class="menu" aria-label="Menu principal">
+          <ul>
+            <li><a href="index.html" aria-current="page">Início</a></li>
+            <li><a href="sobre.html">Sobre mim</a></li>
+            <li><a href="desenvolvedor.html">Desenvolvedor</a></li>
+            <li><a href="empreendedor.html">Empreendedor</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav>
+        <details class="menu-celular">
+          <summary aria-label="Abrir menu">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M2 6h16M2 14h16"/></svg>
+          </summary>
+          <nav aria-label="Menu do celular">
+            <ul>
+              <li><a href="index.html" aria-current="page">Início</a></li>
+              <li><a href="sobre.html">Sobre mim</a></li>
+              <li><a href="desenvolvedor.html">Desenvolvedor</a></li>
+              <li><a href="empreendedor.html">Empreendedor</a></li>
+              <li><a href="contato.html">Contato</a></li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+    </header>
 
     <section class="hero">
-      <div class="container">
-        <img class="avatar" src="img/leto-quadrada.jpg" alt="Foto de Leto Neto" width="180" height="180">
-        <h1>Leto Neto</h1>
-        <p class="subtitulo">Do Piauí para a Califórnia, compartilhando tudo pelo caminho.</p>
-        <div class="botoes">
-          <a class="botao" href="https://www.instagram.com/euletoo/">Siga no Instagram</a>
-          <a class="botao secundario" href="sobre.html">Conheça minha história</a>
-        </div>
-        <div class="numeros">
-          <div><strong>166 mil</strong><span>seguidores no total</span></div>
-          <div><strong>97 mil</strong><span>no Instagram</span></div>
-          <div><strong>46 mil</strong><span>no TikTok</span></div>
-          <div><strong>22 mil</strong><span>no YouTube</span></div>
-        </div>
+      <div class="hero-texto">
+        <h1>Do Piauí para a Califórnia,</h1>
+        <p class="hero-sub">compartilhando tudo pelo caminho.</p>
+      </div>
+      <div class="hero-foto">
+        <div class="hero-brilho" aria-hidden="true"></div>
+        <img class="hero-sol" src="img/sol.webp" alt="" width="640" height="640">
+        <img class="hero-leto" src="img/leto-recorte.webp" alt="Leto Neto de boné, óculos escuros e camisa branca" width="584" height="850">
+        <a class="numero-flutuante fofo boia aperta n-instagram" href="https://www.instagram.com/euletoo/"><strong>97 mil</strong><span>no Instagram</span></a>
+        <a class="numero-flutuante fofo boia b2 aperta n-tiktok" href="https://www.tiktok.com/@letousa"><strong>46 mil</strong><span>no TikTok</span></a>
+        <a class="numero-flutuante fofo boia b3 aperta n-youtube" href="https://www.youtube.com/@euletoo"><strong>22 mil</strong><span>no YouTube</span></a>
       </div>
     </section>
 
-    <section class="secao cinza">
-      <div class="container">
-        <h2 class="centro">O que eu faço</h2>
-        <ul class="cards">
-          <li>
-            <a class="card" href="sobre.html">
-              <span class="icone" aria-hidden="true">📱</span>
-              <h3>Criador de conteúdo</h3>
-              <p>Vida de brasileiro nos EUA, viagens e as novidades que só se vê por aqui.</p>
-              <span class="mais">Sobre mim ›</span>
-            </a>
-          </li>
-          <li>
-            <a class="card" href="desenvolvedor.html">
-              <span class="icone" aria-hidden="true">🤖</span>
-              <h3>Desenvolvedor</h3>
-              <p>Apps Android simples, leves e que respeitam a sua privacidade.</p>
-              <span class="mais">Ver apps ›</span>
-            </a>
-          </li>
-          <li>
-            <a class="card" href="empreendedor.html">
-              <span class="icone" aria-hidden="true">🚀</span>
-              <h3>Empreendedor</h3>
-              <p>Novos projetos e negócios.</p>
-              <span class="em-breve">Em breve</span>
-            </a>
-          </li>
-        </ul>
-      </div>
+    <svg class="topo-onda" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 58C180 4 340 0 560 44S960 112 1200 26V120H0Z" fill="#ffffff"/><path d="M0 62C180 8 340 4 560 48S960 116 1200 30V120H0Z" fill="#f5f0fa"/></svg>
+  </div>
+
+  <main class="conteudo">
+    <div class="botoes">
+      <a class="botao uva aperta" href="https://www.instagram.com/euletoo/">Siga no Instagram</a>
+      <a class="botao secundario leve aperta" href="sobre.html">Conheça minha história</a>
+    </div>
+
+    <p class="total"><strong>166 mil</strong><span>seguidores no total</span></p>
+
+    <section>
+      <h2 class="titulo-secao">O que eu faço</h2>
+      <ul class="cards">
+        <li>
+          <a class="card massa aperta cor-laranja" href="sobre.html">
+            <img class="card-icone icone-celular" src="img/icone-celular.webp" alt="" width="420" height="420">
+            <h3>Criador de conteúdo</h3>
+            <p>Vida de brasileiro nos EUA, viagens e as novidades que só se vê por aqui.</p>
+            <span class="mais">Sobre mim ›</span>
+          </a>
+        </li>
+        <li>
+          <a class="card massa aperta cor-lilas" href="desenvolvedor.html">
+            <img class="card-icone icone-robo" src="img/icone-robo.webp" alt="" width="420" height="420">
+            <h3>Desenvolvedor</h3>
+            <p>Apps Android simples, leves e que respeitam a sua privacidade.</p>
+            <span class="mais">Ver apps ›</span>
+          </a>
+        </li>
+        <li>
+          <a class="card massa aperta cor-rosa" href="empreendedor.html">
+            <img class="card-icone icone-foguete" src="img/icone-foguete.webp" alt="" width="420" height="420">
+            <h3>Empreendedor</h3>
+            <p>Novos projetos e negócios.</p>
+            <span class="em-breve">Em breve</span>
+          </a>
+        </li>
+      </ul>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p>© 2026 Leto Neto. Todos os direitos reservados.</p>
-      <p><a href="https://www.instagram.com/euletoo/">Instagram</a> · <a href="https://www.tiktok.com/@letousa">TikTok</a> · <a href="https://www.youtube.com/@euletoo">YouTube</a> · <a href="privacidade.html">Privacidade</a> · <a href="contato.html">Contato</a></p>
-    </div>
+    <p>© 2026 Leto Neto. Todos os direitos reservados.</p>
+    <p><a href="https://www.instagram.com/euletoo/">Instagram</a> · <a href="https://www.tiktok.com/@letousa">TikTok</a> · <a href="https://www.youtube.com/@euletoo">YouTube</a> · <a href="privacidade.html">Privacidade</a> · <a href="contato.html">Contato</a></p>
   </footer>
 </body>
 </html>
