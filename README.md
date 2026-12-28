@@ -16,7 +16,6 @@ Para ver no computador, basta abrir o `index.html` no navegador.
 
 ## Antes de publicar
 
-- Em `beba-agua.html`, troque o `href="#"` do botão "Google Play" pelo link do app na Play Store.
 - Em `privacidade.html`, ajuste a data de atualização se mudar o texto.
 
 ## Opção 1: GitHub Pages (grátis)
