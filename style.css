@@ -236,7 +236,7 @@ h1, h2, h3 { font-weight: 900; }
   background: radial-gradient(circle, rgba(255, 240, 176, .95) 40%, rgba(255, 226, 140, 0) 71%);
   transform: scale(1.55);
 }
-.hero-sol { position: absolute; left: 13%; top: -8%; width: 66%; }
+.hero-sol { position: absolute; left: 13%; top: -8%; width: 66%; height: auto; }
 .hero-leto { position: absolute; left: 2%; top: 6%; width: 96%; height: auto; }
 
 /* Cartões de números que flutuam em volta da foto */
@@ -379,3 +379,353 @@ h1, h2, h3 { font-weight: 900; }
   gap: 10px 32px;
 }
 .site-footer p { margin: 0; }
+
+/* =========================================================
+   Páginas internas
+   ========================================================= */
+
+/* Topo rosa mais baixo, com as mesmas dunas e a mesma onda */
+.abertura-interna {
+  position: relative;
+  z-index: 2;
+  max-width: var(--largura);
+  margin: 0 auto;
+  padding: 44px 24px 110px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px 40px;
+}
+.abertura-texto { flex: 1 1 340px; min-width: 0; }
+
+.abertura-interna h1 {
+  margin: 18px 0 0;
+  font-size: clamp(44px, 7vw, 88px);
+  line-height: .95;
+  letter-spacing: -0.045em;
+  overflow-wrap: break-word;
+}
+.abertura-sub {
+  margin: 16px 0 0;
+  max-width: 34ch;
+  font-size: clamp(19px, 2.2vw, 24px);
+  line-height: 1.35;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Etiqueta pequena em cápsula */
+.rotulo {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: var(--cartao);
+  font-size: 15px;
+  font-weight: 800;
+  box-shadow: 0 14px 28px rgba(110, 28, 110, .16), inset 3px 3px 5px #ffffff, inset -5px -6px 12px #dccfec;
+}
+
+/* Abertura centralizada, com um ícone grande em cima */
+.abertura-centro {
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 0;
+}
+.abertura-centro .abertura-sub { margin-left: auto; margin-right: auto; }
+.abertura-icone {
+  width: clamp(150px, 24vw, 210px);
+  height: auto;
+  margin: 0 auto 18px;
+  filter: drop-shadow(0 22px 26px rgba(110, 28, 110, .30));
+}
+
+/* Arte ao lado do título: sol atrás e foto ou foguete na frente */
+.abertura-arte {
+  position: relative;
+  flex: 0 1 380px;
+  margin: 0 auto;
+}
+.arte-sol {
+  position: absolute;
+  left: -14%;
+  top: -10%;
+  width: 70%;
+  height: auto;
+}
+
+/* Moldura macia da foto (sobre.html) */
+.moldura {
+  position: relative;
+  padding: 12px;
+  border-radius: var(--raio);
+  background: var(--cartao);
+  rotate: 2deg;
+  box-shadow: 0 18px 34px rgba(110, 28, 110, .30), inset 3px 3px 5px #ffffff, inset -5px -6px 12px #d9c9ea;
+}
+.moldura img {
+  width: 100%;
+  height: auto;
+  border-radius: 30px;
+}
+
+/* Texto corrido */
+.texto-sobre { max-width: 720px; padding-top: 24px; }
+.texto-sobre p { margin: 0 0 18px; font-size: 19px; line-height: 1.6; }
+.texto-sobre strong { font-weight: 800; }
+
+/* ===== Caminho sobre as dunas: Itaueira, Teresina, Califórnia ===== */
+.caminho-area { position: relative; margin: 56px 0 8px; }
+.caminho {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 28px;
+}
+.parada {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 50px 22px 26px;
+  border-radius: 999px 999px 32px 32px / 150px 150px 32px 32px;
+  box-shadow: 0 20px 34px rgba(110, 28, 110, .22), inset 4px 4px 8px rgba(255, 255, 255, .65), inset -8px -10px 20px rgba(120, 20, 90, .24);
+}
+.parada strong { font-size: 24px; font-weight: 900; letter-spacing: -0.03em; line-height: 1.1; }
+.parada > span:last-child { margin-top: 6px; font-weight: 600; }
+.parada-ponto {
+  position: absolute;
+  left: 50%;
+  top: -32px;
+  translate: -50% 0;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--cartao);
+  font-size: 26px;
+  font-weight: 900;
+  box-shadow: 0 18px 34px rgba(110, 28, 110, .30), inset 3px 3px 5px #ffffff, inset -5px -6px 12px #d9c9ea;
+}
+.caminho-trilha { display: none; }
+
+/* No celular, as paradas descem uma abaixo da outra */
+@media (max-width: 719px) {
+  .caminho { gap: 52px; padding-top: 32px; }
+}
+
+/* No computador, três dunas lado a lado, cada uma mais alta, ligadas por uma trilha */
+@media (min-width: 720px) {
+  .caminho-area { height: 332px; }
+  .caminho {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: end;
+  }
+  .parada { justify-content: flex-start; }
+  .parada:nth-child(1) { height: 220px; }
+  .parada:nth-child(2) { height: 260px; }
+  .parada:nth-child(3) { height: 300px; }
+  .caminho-trilha {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .caminho-trilha path {
+    fill: none;
+    stroke: var(--uva);
+    stroke-width: 3;
+    stroke-dasharray: 2 10;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+  }
+}
+
+.botoes-redes { margin-top: 56px; }
+.botoes-redes .botao { flex: 1 1 160px; max-width: 240px; }
+.botoes-centro { justify-content: center; }
+
+/* Cartão claro (Na mídia) */
+.card-claro { background: var(--cartao); }
+.card-claro h3 { padding-right: 0; margin-top: 12px; }
+.card-rotulo { font-size: 15px; font-weight: 800; }
+.cards-midia { padding-top: 40px; }
+
+/* ===== Desenvolvedor e Beba Água ===== */
+.icone-gota { right: 18px; top: -54px; width: 104px; height: 121px; filter: drop-shadow(0 14px 16px rgba(40, 60, 140, .30)); }
+.abertura-gota { width: clamp(120px, 18vw, 160px); }
+
+.google-play {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: -18px;
+  padding: 14px 30px 14px 24px;
+  border-radius: 999px;
+  background: var(--uva);
+  color: #ffffff;
+  text-decoration: none;
+  text-align: left;
+  line-height: 1.15;
+}
+.google-play:hover { color: #ffffff; }
+.google-play-icone { width: 26px; height: 26px; }
+.google-play small { display: block; font-size: 14px; font-weight: 600; }
+.google-play b { display: block; font-size: 21px; font-weight: 900; letter-spacing: -0.02em; }
+
+.funcionalidades {
+  list-style: none;
+  margin: 0;
+  padding: 44px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 26px;
+}
+.funcionalidades li {
+  display: flex;
+  flex-direction: column;
+  padding: 26px 24px 28px;
+  border-radius: var(--raio);
+}
+.funcionalidades strong { margin-top: 18px; font-size: 22px; font-weight: 900; letter-spacing: -0.03em; line-height: 1.1; }
+.funcionalidades span:last-child { margin-top: 8px; font-weight: 600; line-height: 1.45; }
+
+.func-icone,
+.rede-icone {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--cartao);
+  color: var(--uva);
+}
+.func-icone svg,
+.rede-icone svg { width: 26px; height: 26px; }
+
+.caixa-privacidade {
+  margin: 72px 0 72px;
+  padding: 36px 32px;
+  border-radius: var(--raio);
+  background: var(--cartao);
+  text-align: center;
+}
+.caixa-privacidade h2 { margin: 0 0 12px; font-size: clamp(30px, 4vw, 40px); letter-spacing: -0.04em; line-height: 1; }
+.caixa-privacidade p { max-width: 60ch; margin: 0 auto 12px; font-size: 18px; }
+.mais { font-weight: 800; text-decoration: underline; text-underline-offset: 4px; }
+
+/* ===== Empreendedor: foguete bem grande ===== */
+.abertura-interna .titulo-gigante { font-size: clamp(76px, 13vw, 160px); }
+.abertura-foguete .abertura-arte { flex: 0 1 420px; }
+.abertura-foguete .arte-sol { left: 8%; top: 4%; width: 74%; }
+.foguete-gigante {
+  position: relative;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 30px 30px rgba(110, 28, 110, .30));
+}
+.abertura-foguete + .topo-onda { z-index: 1; }
+
+/* ===== Contato ===== */
+.email-destaque {
+  display: block;
+  max-width: 640px;
+  margin-top: -18px;
+  padding: 24px 28px;
+  border-radius: 999px;
+  background: var(--uva);
+  color: #ffffff;
+  text-align: center;
+  text-decoration: none;
+  font-size: clamp(17px, 4.4vw, 28px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+.email-destaque:hover { color: #ffffff; }
+
+.redes {
+  list-style: none;
+  margin: 0;
+  padding: 44px 0 72px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+.redes a {
+  height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 22px 24px;
+  border-radius: var(--raio);
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+.redes a span:last-child { margin-left: auto; font-size: 17px; font-weight: 700; letter-spacing: 0; }
+
+/* ===== Privacidade: visual simples, só texto ===== */
+.topo-simples .abertura-interna { padding-bottom: 100px; }
+.texto {
+  max-width: 720px;
+  padding: 16px 0 64px;
+  font-size: 18px;
+  line-height: 1.7;
+}
+.texto h2 { margin: 44px 0 10px; font-size: 26px; line-height: 1.15; letter-spacing: -0.03em; }
+.texto p { margin: 0 0 16px; }
+.texto ul { margin: 0 0 16px; padding-left: 1.3em; }
+.texto li { margin-bottom: 8px; }
+.texto strong { font-weight: 800; }
+.texto a { text-underline-offset: 3px; overflow-wrap: anywhere; }
+.atualizacao { font-weight: 700; }
+.parada-ponto { color: var(--uva); }
+.parada-ponto svg { width: 28px; height: 28px; }
+
+/* ===== Ajustes das páginas internas ===== */
+/* As dunas ficam só na faixa de baixo, longe dos textos, para manter o contraste */
+.topo-interno .topo-dunas {
+  top: auto;
+  bottom: 0;
+  height: 200px;
+  object-position: 50% 30%;
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 90px);
+  mask-image: linear-gradient(180deg, transparent, #000 90px);
+}
+.topo-interno .abertura-interna { padding-bottom: 150px; }
+.topo-interno .abertura-centro { padding-bottom: 140px; }
+
+/* Primeiro título logo depois da onda: menos espaço */
+.conteudo > section:first-child > .titulo-secao { margin-top: 28px; }
+.conteudo > .botoes:last-child { margin-bottom: 80px; }
+
+/* Lista com um cartão só: ele não estica por toda a largura */
+.cards-poucos { grid-template-columns: repeat(auto-fill, minmax(280px, 340px)); }
+@media (max-width: 400px) { .cards-poucos { grid-template-columns: 1fr; } }
+
+/* Trilha pontilhada passando por cima das dunas */
+@media (min-width: 720px) {
+  .caminho-trilha { z-index: 2; pointer-events: none; }
+  .parada-ponto { z-index: 3; }
+}
+
+.redes { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+@media (max-width: 400px) { .redes { grid-template-columns: 1fr; } }
+.redes a span:last-child { white-space: nowrap; }
+.sem-quebra { white-space: nowrap; }
+.topo-interno .topo-dunas { height: 240px; object-position: 50% 82%; }
+.topo-interno .abertura-interna,
+.topo-interno .abertura-centro { padding-bottom: 196px; }
+.topo-simples .abertura-interna { padding-bottom: 110px; }

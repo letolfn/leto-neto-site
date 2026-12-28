@@ -5,70 +5,95 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Beba Água · Leto Neto</title>
   <meta name="description" content="Beba Água: um lembrete simples para tomar água, com meta diária, histórico e notificações.">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#ff7f9b">
   <link rel="icon" href="img/leto-quadrada.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700;800;900&amp;display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <a class="logo" href="index.html">Leto Neto</a>
-      <nav class="menu" aria-label="Menu principal">
-        <ul>
-          <li><a href="index.html">Início</a></li>
-          <li><a href="sobre.html">Sobre mim</a></li>
-          <li><a href="desenvolvedor.html" aria-current="page">Desenvolvedor</a></li>
-          <li><a href="empreendedor.html">Empreendedor</a></li>
-          <li><a href="contato.html">Contato</a></li>
-        </ul>
-      </nav>
+  <div class="topo topo-interno">
+    <img class="topo-dunas" src="img/dunas.jpg" alt="" width="1500" height="1650">
+
+    <header class="site-header">
+      <div class="menu-capsula">
+        <a class="logo" href="index.html">Leto Neto</a>
+        <nav class="menu" aria-label="Menu principal">
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre mim</a></li>
+            <li><a href="desenvolvedor.html" aria-current="page">Desenvolvedor</a></li>
+            <li><a href="empreendedor.html">Empreendedor</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav>
+        <details class="menu-celular">
+          <summary aria-label="Abrir menu">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M2 6h16M2 14h16"/></svg>
+          </summary>
+          <nav aria-label="Menu do celular">
+            <ul>
+              <li><a href="index.html">Início</a></li>
+              <li><a href="sobre.html">Sobre mim</a></li>
+              <li><a href="desenvolvedor.html" aria-current="page">Desenvolvedor</a></li>
+              <li><a href="empreendedor.html">Empreendedor</a></li>
+              <li><a href="contato.html">Contato</a></li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <section class="abertura-interna abertura-centro">
+      <svg class="abertura-icone abertura-gota boia" viewBox="0 0 120 140" aria-hidden="true">
+          <defs>
+            <linearGradient id="gota-cor-topo" x1="0.2" y1="0" x2="0.8" y2="1"><stop offset="0" stop-color="#a9e2ff"/><stop offset="1" stop-color="#3d7fe6"/></linearGradient>
+            <radialGradient id="gota-sombra-topo" cx="0.7" cy="0.85" r="0.6"><stop offset="0" stop-color="#1f4aa8" stop-opacity=".55"/><stop offset="1" stop-color="#1f4aa8" stop-opacity="0"/></radialGradient>
+          </defs>
+          <path d="M60 6C60 6 14 62 14 92a46 46 0 0 0 92 0C106 62 60 6 60 6Z" fill="url(#gota-cor-topo)"/>
+          <path d="M60 6C60 6 14 62 14 92a46 46 0 0 0 92 0C106 62 60 6 60 6Z" fill="url(#gota-sombra-topo)"/>
+          <ellipse cx="40" cy="86" rx="10" ry="18" fill="#ffffff" opacity=".75" transform="rotate(18 40 86)"/>
+          <circle cx="47" cy="114" r="4" fill="#ffffff" opacity=".5"/>
+        </svg>
+      <h1>Beba Água</h1>
+      <p class="abertura-sub">Um lembrete simples para tomar água. Defina sua meta, registre cada copo com um toque e acompanhe sua semana.</p>
+    </section>
+
+    <svg class="topo-onda" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 58C180 4 340 0 560 44S960 112 1200 26V120H0Z" fill="#ffffff"/><path d="M0 62C180 8 340 4 560 48S960 116 1200 30V120H0Z" fill="#f5f0fa"/></svg>
+  </div>
+
+  <main class="conteudo">
+    <div class="botoes botoes-centro">
+      <!-- ESPAÇO RESERVADO: troque o href pelo link do app na Play Store
+           (ex.: https://play.google.com/store/apps/details?id=SEU.PACOTE)
+           e, se quiser, substitua o conteúdo pelo selo oficial do Google Play. -->
+      <a class="google-play uva aperta" href="#" aria-label="Disponível no Google Play (em breve)">
+        <svg class="google-play-icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5Z" fill="#ffffff"/></svg>
+        <span><small>Disponível no</small><b>Google Play</b></span>
+      </a>
     </div>
-  </header>
 
-  <main>
-
-    <section class="hero">
-      <div class="container">
-        <span class="icone" aria-hidden="true">💧</span>
-        <h1>Beba Água</h1>
-        <p class="subtitulo">Um lembrete simples para tomar água. Defina sua meta, registre cada copo com um toque e acompanhe sua semana.</p>
-
-        <!-- ESPAÇO RESERVADO: troque o href pelo link do app na Play Store
-             (ex.: https://play.google.com/store/apps/details?id=SEU.PACOTE)
-             e, se quiser, substitua o conteúdo pelo selo oficial do Google Play. -->
-        <a class="google-play" href="#" aria-label="Disponível no Google Play (em breve)">
-          <span aria-hidden="true">▶</span>
-          <span><small>Disponível no</small><b>Google Play</b></span>
-        </a>
-      </div>
+    <section>
+      <h2 class="titulo-secao">Funcionalidades</h2>
+      <ul class="funcionalidades">
+        <li class="massa cor-laranja"><span class="func-icone fofo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span><strong>Meta diária</strong><span>Escolha quanto quer beber por dia e veja o progresso.</span></li>
+        <li class="massa cor-lilas"><span class="func-icone fofo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span><strong>Botões rápidos</strong><span>Registre 200, 300 ou 500 ml com um único toque.</span></li>
+        <li class="massa cor-rosa"><span class="func-icone fofo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><strong>Histórico de 7 dias</strong><span>Confira como foi a sua hidratação na última semana.</span></li>
+        <li class="massa cor-laranja"><span class="func-icone fofo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4l2-2Z"/><path d="M10 21a2 2 0 0 0 4 0"/></svg></span><strong>Lembretes</strong><span>Receba notificações para não esquecer de beber água.</span></li>
+      </ul>
     </section>
 
-    <section class="secao cinza">
-      <div class="container">
-        <h2 class="centro">Funcionalidades</h2>
-        <ul class="funcionalidades">
-          <li><strong>🎯 Meta diária</strong><span>Escolha quanto quer beber por dia e veja o progresso.</span></li>
-          <li><strong>⚡ Botões rápidos</strong><span>Registre 200, 300 ou 500 ml com um único toque.</span></li>
-          <li><strong>📅 Histórico de 7 dias</strong><span>Confira como foi a sua hidratação na última semana.</span></li>
-          <li><strong>🔔 Lembretes</strong><span>Receba notificações para não esquecer de beber água.</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="secao">
-      <div class="container texto centro">
-        <h2>Sua privacidade.</h2>
-        <p>Seus registros de água, sua meta e seus lembretes ficam só no seu aparelho. Sem conta e sem login. O app exibe anúncios do Google AdMob.</p>
-        <p><a href="privacidade.html">Leia a Política de Privacidade ›</a></p>
-      </div>
+    <section class="caixa-privacidade leve">
+      <h2>Sua privacidade.</h2>
+      <p>Seus registros de água, sua meta e seus lembretes ficam só no seu aparelho. Sem conta e sem login. O app exibe anúncios do Google AdMob.</p>
+      <p><a class="mais" href="privacidade.html">Leia a Política de Privacidade ›</a></p>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p>© 2026 Leto Neto. Todos os direitos reservados.</p>
-      <p><a href="https://www.instagram.com/euletoo/">Instagram</a> · <a href="https://www.tiktok.com/@letousa">TikTok</a> · <a href="https://www.youtube.com/@euletoo">YouTube</a> · <a href="privacidade.html">Privacidade</a> · <a href="contato.html">Contato</a></p>
-    </div>
+    <p>© 2026 Leto Neto. Todos os direitos reservados.</p>
+    <p><a href="https://www.instagram.com/euletoo/">Instagram</a> · <a href="https://www.tiktok.com/@letousa">TikTok</a> · <a href="https://www.youtube.com/@euletoo">YouTube</a> · <a href="privacidade.html">Privacidade</a> · <a href="contato.html">Contato</a></p>
   </footer>
 </body>
 </html>
